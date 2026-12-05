@@ -1,0 +1,36 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+*-checkpoint.ipynb
+
+# Env / secrets
+.env
+.env.local
+*.key
+credentials.json
+
+# Local data not part of the release
+data/inputs/
+data/outputs/1-morphometrics/
+data/outputs/2-street_view_imagery/
+data/outputs/3-unified_multi_exposure/
+data/outputs/5-analysis/

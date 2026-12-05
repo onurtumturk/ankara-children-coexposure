@@ -1,0 +1,24 @@
+name: momepy_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - geopandas
+  - momepy
+  - libpysal
+  - osmnx
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - networkx
+  - pyarrow
+  - openpyxl
+  - jupyter
+  - pip
+  - pip:
+    - earthengine-api
+    - geemap
+    - zensvi
+    - torch
+    - overturemaps
+    - prince
